@@ -1,0 +1,23 @@
+{
+    "workload_name": "stats",
+    "trainset": "finetune",
+    "testset": "test",
+    "workloads_dir": "/data2/xuyining/mscn/data/stats",
+    "results_dir": "/data2/xuyining/mscn/data/stats/results",
+    "column_min_max_file": "/data2/xuyining/mscn/data/stats/column_min_max_vals.csv",
+    
+    "epochs": 1000,
+    "batch": 1024,
+    "hid": 256,
+    "lr": 0.0001,
+    "cuda": true,
+
+    "num_buckets": 16,
+
+    "num_samples": 1000,
+    "use_single_embedding": 1,
+    "train_embedding_file": "/data2/xuyining/mscn/data/stats/embedding/single/finetune_embedding.pt",
+    "test_embedding_file": "/data2/xuyining/mscn/data/stats/embedding/single/test_embedding.pt",
+
+    "use_join_embedding": 0
+}

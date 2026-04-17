@@ -12,8 +12,8 @@ DB_CONFIG = {
     "port": 5433
 }
 
-INPUT_CSV = "/data2/xuyining/learnedcardinalities/data/stats/finetune.csv"
-OUTPUT_BITMAP = "/data2/xuyining/learnedcardinalities/data/stats/finetune.bitmaps"
+INPUT_CSV = "/data2/xuyining/mscn/data/stats/finetune.csv"
+OUTPUT_BITMAP = "/data2/xuyining/mscn/data/stats/finetune.bitmaps"
 SAMPLE_SIZE = 1000  # 对应位图 1000 bits
 # =========================
 

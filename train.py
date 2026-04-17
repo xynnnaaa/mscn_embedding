@@ -158,7 +158,7 @@ def train_and_predict(config):
     use_join_embedding = config.get("use_join_embedding", 0)
 
     model_id = f"{workload_name}_{trainset}_{lr}_{num_epochs}_{batch_size}"
-    checkpoint_dir = "/data2/xuyining/learnedcardinalities/checkpoints"
+    checkpoint_dir = "/data2/xuyining/mscn/checkpoints"
     os.makedirs(checkpoint_dir, exist_ok=True)
     # 添加时间戳
     timestamp = datetime.datetime.now().strftime("%m%d_%H%M%S")

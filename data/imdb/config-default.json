@@ -1,0 +1,23 @@
+{
+    "workload_name": "imdb",
+    "trainset": "finetune-default",
+    "testset": "test",
+    "workloads_dir": "/data2/xuyining/mscn/data/imdb",
+    "results_dir": "/data2/xuyining/mscn/data/imdb/results",
+    "column_min_max_file": "/data2/xuyining/mscn/data/imdb/imdb_column_stats_full.csv",
+    
+    "epochs": 1000,
+    "batch": 1024,
+    "hid": 256,
+    "lr": 0.001,
+    "cuda": true,
+
+    "num_buckets": 16,
+
+    "num_samples": 1000,
+    "use_single_embedding": 1,
+    "train_embedding_file": "/data2/xuyining/mscn/data/imdb/embedding/single/finetune_embedding_default.pt",
+    "test_embedding_file": "/data2/xuyining/mscn/data/imdb/embedding/single/test_embedding_default.pt",
+
+    "use_join_embedding": 0
+}
